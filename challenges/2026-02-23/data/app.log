@@ -1,0 +1,12 @@
+2026-02-23T09:00:01Z api-gateway INFO request_complete status=200 path=/v1/chat
+2026-02-23T09:00:02Z auth INFO token_issued user_id=12
+2026-02-23T09:00:03Z worker WARN retrying_job job_id=9081
+2026-02-23T09:00:04Z api-gateway ERROR upstream_timeout path=/v1/chat
+2026-02-23T09:00:05Z auth ERROR jwt_signature_invalid token_id=abc9
+2026-02-23T09:00:06Z worker ERROR queue_timeout job_id=9082
+2026-02-23T09:00:07Z api-gateway INFO request_complete status=201 path=/v1/docs
+2026-02-23T09:00:08Z api-gateway ERROR upstream_timeout path=/v1/chat
+2026-02-23T09:00:09Z worker INFO job_completed job_id=9081
+2026-02-23T09:00:10Z auth ERROR oauth_provider_unreachable provider=github
+2026-02-23T09:00:11Z worker ERROR queue_timeout job_id=9083
+2026-02-23T09:00:12Z malformed_line_without_required_fields

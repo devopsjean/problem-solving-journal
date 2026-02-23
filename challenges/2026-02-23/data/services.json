@@ -1,0 +1,45 @@
+[
+  {
+    "name": "api-gateway",
+    "owner": "platform",
+    "status": "active",
+    "p95_ms": 410,
+    "error_rate": 0.031
+  },
+  {
+    "name": "auth",
+    "owner": "identity",
+    "status": "active",
+    "p95_ms": 280,
+    "error_rate": 0.014
+  },
+  {
+    "name": "worker",
+    "owner": "core",
+    "status": "active",
+    "p95_ms": 520,
+    "error_rate": 0.018
+  },
+  {
+    "name": "billing",
+    "owner": "payments",
+    "status": "maintenance",
+    "p95_ms": 700,
+    "error_rate": 0.12
+  },
+  {
+    "name": "notifier",
+    "owner": "platform",
+    "status": "active",
+    "p95_ms": 260,
+    "error_rate": 0.041
+  },
+  {
+    "name": "search",
+    "owner": "core",
+    "status": "active",
+    "p95_ms": 340,
+    "error_rate": 0.025
+  },
+  "invalid-entry"
+]
